@@ -41,7 +41,7 @@ The gcode portion of the file appears to be mainly straight forward. One unique 
 ## Initalization
 To start to figure out the correct initialization of for the printer the following was extracted from a sample `.gx` file. We've looked up the various calls and documented them based on the data found on [Marlin Gcode Page](https://marlinfw.org/meta/gcode/).
 
-    M118 X51.00 Y48.00 Z15.80 T1;
+    M118 X51.00 Y48.00 Z15.80 T1; not clear, spec says this is supposed to be used to output to the display.
     M140 S{material_bed_temperature, initial_extruder_nr} T0 ; set bed temperature
     M104 S{material_print_temperature_layer_0, 0} T0 ; set right extruder temp
     M104 S{material_print_temperature_layer_0, 1} T1 ; set left extruder temp
