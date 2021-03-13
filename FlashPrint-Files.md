@@ -50,5 +50,5 @@ To start to figure out the correct initialization of for the printer the followi
     M132 X Y Z A B ; recall home offsets
     G1 Z50.000 F420 ; Move Z to 50
     G161 X Y F3300 ; move x and y to home
-    M651 ; ????
+    M651 ; Turn chassis fan on (which I don't think the printer has)
 
